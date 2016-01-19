@@ -1,6 +1,6 @@
 ## develop
 
-1. 開発
+1 . 開発
 ```.sh
 git clone git@github.com:pollseed/markov-lib.git
 git checkout -b {issue_number_comments}
@@ -9,4 +9,4 @@ git checkout -b {issue_number_comments}
 git push origin issue_number_comments
 ```
 
-2. pull request
+2 . pull request
